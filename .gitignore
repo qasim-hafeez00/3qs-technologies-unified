@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.lcov
+.nyc_output
+
+# Production builds
+dist/
+build/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Deployment packages (user can recreate these)
+*.zip
+!node_modules/**/*.zip
+
+# Package manager locks (optional - you may want to commit these)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Deployment folders
+dist/public-essential/
+
+# Optional: Keep deployment packages but ignore large ones
+# Uncomment if you want to ignore deployment zips
+# 3qs-*-deployment.zip
+

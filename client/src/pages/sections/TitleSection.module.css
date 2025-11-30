@@ -1,0 +1,34 @@
+/* Scoped styles for TitleSection decorative mark */
+.titleMark {
+  display: inline-block;
+  position: relative;
+}
+.markLeft,
+.markRight {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  background-color: #080C44;
+  border-radius: 6px;
+  transform-origin: center;
+}
+.markLeft {
+  left: 8%;
+  width: 28%;
+  transform: skewY(-12deg) scaleX(0.98);
+  opacity: 0.98;
+}
+.markRight {
+  right: 8%;
+  width: 60%;
+  transform: skewY(6deg) translateY(6%);
+  opacity: 0.95;
+}
+@media (min-width: 640px) {
+  .markLeft { left: 6%; width: 30%; }
+  .markRight { right: 6%; width: 58%; }
+}
+@media (min-width: 1024px) {
+  .markLeft { left: 4%; width: 34%; }
+  .markRight { right: 4%; width: 56%; }
+}
